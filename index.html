@@ -1,0 +1,2207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ucapan Ulang Tahun Dek Aldi</title>
+
+  <!-- Google Fonts: Montserrat (sporty elegant), Outfit (modern clean), JetBrains Mono (spec badges) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN for responsive utility styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Montserrat', 'sans-serif'],
+            sans: ['Outfit', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#060608',
+            crimson: '#e11d48',
+            crimsonDark: '#9f1239',
+            gold: '#d4af37',
+            goldLight: '#f6df8c',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Tone.js for rich synthesized birthday music (graceful Web Audio fallback built-in) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+  <style>
+    /* =====================================================================
+       CUSTOM THEME VARIABLES & BASE STYLES
+       Color Palette: Black (#060608), White (#f8fafc), Red (#e11d48), Gold (#d4af37)
+       ===================================================================== */
+    :root {
+      --bg-primary: #060608;
+      --accent-red: #e11d48;
+      --accent-gold: #d4af37;
+      --accent-gold-light: #f9e498;
+      --rim-glow-color: rgba(225, 29, 72, 0.32);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      font-family: 'Outfit', sans-serif;
+      color: #f8fafc;
+      background:
+        radial-gradient(ellipse 90% 55% at 50% 0%, rgba(225, 29, 72, 0.14), transparent 62%),
+        radial-gradient(ellipse 70% 45% at 85% 32%, rgba(212, 175, 55, 0.10), transparent 55%),
+        radial-gradient(ellipse 65% 40% at 15% 45%, rgba(225, 29, 72, 0.08), transparent 60%),
+        linear-gradient(180deg, #050507 0%, #0b090c 42%, #070609 78%, #040406 100%);
+    }
+
+    /* Cinematic metallic gold-white text shimmer */
+    .text-gold-gradient {
+      background: linear-gradient(110deg, #ffffff 0%, #f6df8c 28%, #d4af37 52%, #ffffff 74%, #f6df8c 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: goldShimmer 5.5s linear infinite;
+    }
+
+    @keyframes goldShimmer {
+      0% { background-position: 0% center; }
+      100% { background-position: 220% center; }
+    }
+
+    /* Premium glass card with subtle crimson-gold border highlight */
+    .glass-premium {
+      background: linear-gradient(145deg, rgba(22, 18, 22, 0.78) 0%, rgba(10, 9, 12, 0.88) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.72),
+        0 0 40px rgba(225, 29, 72, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+
+    /* Glowing primary CTA button ("BUKA UCAPAN") */
+    .btn-cta-glow {
+      position: relative;
+      background: linear-gradient(135deg, #be123c 0%, #e11d48 50%, #b45309 100%);
+      background-size: 200% 200%;
+      border: 1px solid rgba(246, 223, 140, 0.58);
+      box-shadow:
+        0 10px 30px rgba(225, 29, 72, 0.45),
+        0 0 22px rgba(212, 175, 55, 0.28),
+        inset 0 1px 1px rgba(255, 255, 255, 0.45);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, background-position 0.4s ease;
+      overflow: hidden;
+    }
+
+    .btn-cta-glow::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+      transform: skewX(-24deg);
+      animation: buttonSweep 3.2s infinite ease-in-out;
+    }
+
+    .btn-cta-glow:hover {
+      transform: translateY(-2px) scale(1.03);
+      background-position: 100% 0%;
+      box-shadow:
+        0 14px 38px rgba(225, 29, 72, 0.62),
+        0 0 32px rgba(246, 223, 140, 0.42),
+        inset 0 1px 1px rgba(255, 255, 255, 0.6);
+    }
+
+    .btn-cta-glow:active {
+      transform: scale(0.97);
+    }
+
+    @keyframes buttonSweep {
+      0%, 40% { left: -120%; }
+      80%, 100% { left: 160%; }
+    }
+
+    /* Sporty pill action buttons */
+    .btn-glass {
+      background: rgba(20, 18, 22, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: all 0.22s ease;
+    }
+
+    .btn-glass:hover {
+      border-color: rgba(212, 175, 55, 0.65);
+      background: rgba(34, 24, 30, 0.85);
+      box-shadow: 0 0 18px rgba(212, 175, 55, 0.22);
+      transform: translateY(-1px);
+    }
+
+    .btn-glass:active {
+      transform: scale(0.96);
+    }
+
+    /* Subtle rotating conic halo behind intro badge */
+    .pulse-ring {
+      animation: pulseRing 2.6s ease-out infinite;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.88); opacity: 0.72; }
+      70% { transform: scale(1.25); opacity: 0; }
+      100% { transform: scale(1.25); opacity: 0; }
+    }
+
+    /* Reveal transitions for Opening Screen vs Main Stage */
+    #intro-screen {
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.85s ease;
+    }
+
+    #intro-screen.hidden-stage {
+      opacity: 0;
+      transform: scale(1.06);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    #main-stage {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    #main-stage.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Staggered content animation classes */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(24px) scale(0.98);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .revealed .reveal-item {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .delay-1 { transition-delay: 0.12s; }
+    .delay-2 { transition-delay: 0.28s; }
+    .delay-3 { transition-delay: 0.48s; }
+    .delay-4 { transition-delay: 0.68s; }
+    .delay-5 { transition-delay: 0.88s; }
+    .delay-6 { transition-delay: 1.08s; }
+    .delay-7 { transition-delay: 1.28s; }
+
+    /* PCX smooth entrance drive-in effect */
+    .pcx-entrance {
+      opacity: 0;
+      transform: translateX(48px) scale(0.97);
+      transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1) 0.25s, transform 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.25s;
+    }
+
+    .revealed .pcx-entrance {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+    }
+
+    /* Headlight & Hazard toggle effects */
+    .pcx-beam {
+      transition: opacity 0.45s ease;
+      transform-origin: 256px 248px;
+    }
+
+    .lights-off .pcx-beam,
+    .lights-off .pcx-drl-glow,
+    .lights-off .pcx-tail-glow {
+      opacity: 0.12 !important;
+    }
+
+    /* Answer Back blinker flash animation */
+    @keyframes hazardFlash {
+      0%, 100% { opacity: 0; }
+      20%, 60% { opacity: 1; }
+      40%, 80% { opacity: 0; }
+    }
+
+    .answer-back-active .pcx-blinker {
+      animation: hazardFlash 0.9s ease-in-out 2;
+    }
+
+    /* Cinematic moving spotlight beam over the motorcycle stage */
+    @keyframes rimBreathe {
+      0%, 100% { opacity: 0.65; transform: scale(1); }
+      50% { opacity: 0.95; transform: scale(1.06); }
+    }
+
+    .rim-breathe {
+      animation: rimBreathe 4.8s ease-in-out infinite;
+    }
+
+    /* Realistic headlight flash on intro teaser */
+    @keyframes introHeadlightPulse {
+      0%, 100% { opacity: 0.52; filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.65)); }
+      50% { opacity: 1; filter: drop-shadow(0 0 28px rgba(246, 223, 140, 0.95)); }
+    }
+
+    .intro-drl-pulse {
+      animation: introHeadlightPulse 2.4s ease-in-out infinite;
+    }
+
+    /* Floating birthday balloons */
+    @keyframes balloonRise {
+      0% {
+        transform: translateY(0) translateX(0) rotate(-3deg);
+        opacity: 0;
+      }
+      10% { opacity: 0.92; }
+      50% { transform: translateY(-52vh) translateX(18px) rotate(4deg); }
+      90% { opacity: 0.85; }
+      100% {
+        transform: translateY(-118vh) translateX(-14px) rotate(-4deg);
+        opacity: 0;
+      }
+    }
+
+    .floating-balloon {
+      position: fixed;
+      bottom: -140px;
+      pointer-events: none;
+      z-index: 15;
+      will-change: transform, opacity;
+      animation: balloonRise linear forwards;
+    }
+
+    /* Twinkling background sparkles */
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.15; transform: scale(0.75) rotate(0deg); }
+      50% { opacity: 0.95; transform: scale(1.2) rotate(18deg); }
+    }
+
+    .sparkle-star {
+      position: absolute;
+      pointer-events: none;
+      animation: twinkle ease-in-out infinite;
+    }
+
+    /* Subtle bunting sway animation */
+    @keyframes buntingSway {
+      0%, 100% { transform: rotate(-0.8deg); }
+      50% { transform: rotate(0.8deg); }
+    }
+
+    .bunting-sway {
+      transform-origin: top center;
+      animation: buntingSway 4.2s ease-in-out infinite;
+    }
+
+    /* Candle flame flicker */
+    @keyframes flameFlicker {
+      0%, 100% { transform: scaleY(1) skewX(0deg); opacity: 0.96; }
+      25% { transform: scaleY(1.12) skewX(-4deg); opacity: 1; }
+      50% { transform: scaleY(0.92) skewX(3deg); opacity: 0.88; }
+      75% { transform: scaleY(1.08) skewX(2deg); opacity: 1; }
+    }
+
+    .candle-flame {
+      transform-origin: bottom center;
+      animation: flameFlicker 0.65s ease-in-out infinite;
+    }
+
+    /* Equalizer bars when music is ON */
+    @keyframes eqBar {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+
+    .eq-bar {
+      width: 2.5px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #f6df8c, #e11d48);
+      height: 4px;
+    }
+
+    .music-playing .eq-bar:nth-child(1) { animation: eqBar 0.55s ease-in-out infinite 0.05s; }
+    .music-playing .eq-bar:nth-child(2) { animation: eqBar 0.42s ease-in-out infinite 0.18s; }
+    .music-playing .eq-bar:nth-child(3) { animation: eqBar 0.62s ease-in-out infinite 0.10s; }
+    .music-playing .eq-bar:nth-child(4) { animation: eqBar 0.48s ease-in-out infinite 0.25s; }
+
+    /* Toast notification pill */
+    #toast-pill {
+      transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Wet asphalt grid / subtle perspective reflection sheen */
+    .asphalt-floor {
+      background:
+        radial-gradient(ellipse 68% 45% at 50% 0%, rgba(255, 255, 255, 0.09), transparent 70%),
+        radial-gradient(ellipse 40% 50% at 22% 18%, rgba(226, 240, 255, 0.18), transparent 68%),
+        radial-gradient(ellipse 35% 45% at 80% 15%, rgba(225, 29, 72, 0.20), transparent 68%),
+        linear-gradient(180deg, rgba(18, 16, 22, 0.92) 0%, rgba(9, 8, 11, 0.98) 45%, #040406 100%);
+    }
+
+    /* Subtle noise sheen for realism */
+    .asphalt-texture {
+      background-image:
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 5px),
+        linear-gradient(180deg, rgba(212, 175, 55, 0.12) 0%, transparent 12%);
+    }
+
+    /* Color swatch active ring */
+    .swatch-btn.active {
+      border-color: #f6df8c;
+      box-shadow: 0 0 14px rgba(246, 223, 140, 0.45);
+      transform: translateY(-1px);
+    }
+  </style>
+</head>
+<body class="relative selection:bg-crimson selection:text-white">
+
+  <!-- =====================================================================
+       AMBIENT NIGHT BACKGROUND LAYER (Bokeh Lights & Twinkling Gold Stars)
+       ===================================================================== -->
+  <canvas id="bokeh-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-75"></canvas>
+
+  <!-- Subtle twinkling decorative sparkles scattered in night sky -->
+  <div id="sparkles-container" class="fixed inset-0 pointer-events-none z-0 overflow-hidden"></div>
+
+  <!-- Confetti canvas overlay (always above cards, never blocks clicks) -->
+  <canvas id="confetti-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-50"></canvas>
+
+  <!-- Dynamic balloons container -->
+  <div id="balloons-layer" class="fixed inset-0 pointer-events-none z-10 overflow-hidden"></div>
+
+  <!-- Non-blocking toast notification pill -->
+  <div
+    id="toast-pill"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-4 px-5 py-2.5 rounded-full bg-zinc-950/90 border border-gold/50 text-sm font-medium text-goldLight shadow-[0_10px_30px_rgba(0,0,0,0.8)] backdrop-blur-md whitespace-nowrap"
+  >
+    Siap merayakan!
+  </div>
+
+  <!-- =====================================================================
+       STAGE 1: OPENING / INTRO SCREEN
+       Features cinematic teaser, PCX silhouette eyes, and "BUKA UCAPAN" button
+       ===================================================================== -->
+  <section
+    id="intro-screen"
+    class="fixed inset-0 z-40 flex flex-col items-center justify-center px-5 py-8 text-center bg-[radial-gradient(ellipse_80%_55%_at_50%_40%,rgba(159,18,57,0.22),rgba(6,6,8,0.97)_70%,#040406_100%)]"
+  >
+    <!-- Floating top music pill on intro screen so user can opt-in early too -->
+    <div class="absolute top-5 right-5 z-10">
+      <button
+        type="button"
+        data-music-toggle
+        class="btn-glass flex items-center gap-2.5 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide text-zinc-100 cursor-pointer"
+        aria-label="Toggle musik ulang tahun"
+      >
+        <span class="eq-wrap flex items-end gap-[2.5px] h-3.5" aria-hidden="true">
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+        </span>
+        <span class="music-label">Musik: OFF</span>
+      </button>
+    </div>
+
+    <!-- Center intro emblem & teaser -->
+    <div class="relative max-w-xl w-full flex flex-col items-center">
+      <!-- Pulsing circular glow ring -->
+      <div class="relative mb-6 flex items-center justify-center">
+        <div class="absolute w-32 h-32 sm:w-40 sm:h-40 rounded-full border border-gold/40 pulse-ring"></div>
+        <div class="absolute w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-crimson/20 blur-2xl"></div>
+
+        <!-- Front Signature PCX DRL "Eyes" Teaser SVG -->
+        <svg
+          class="relative w-48 sm:w-64 h-20 intro-drl-pulse"
+          viewBox="0 0 260 80"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <!-- Left sharp Honda PCX DRL eyebrow -->
+          <path
+            d="M18 22 C44 38, 72 46, 108 50 L118 43 C84 36, 52 27, 26 14 Z"
+            fill="url(#introDrlGrad)"
+          />
+          <path
+            d="M32 38 C56 49, 78 55, 104 58 L102 63 C74 60, 50 53, 28 42 Z"
+            fill="#ffffff"
+            opacity="0.88"
+          />
+          <!-- Right sharp Honda PCX DRL eyebrow -->
+          <path
+            d="M242 22 C216 38, 188 46, 152 50 L142 43 C176 36, 208 27, 234 14 Z"
+            fill="url(#introDrlGrad)"
+          />
+          <path
+            d="M228 38 C204 49, 182 55, 156 58 L158 63 C186 60, 210 53, 232 42 Z"
+            fill="#ffffff"
+            opacity="0.88"
+          />
+          <!-- Center red accent crest -->
+          <path d="M123 48 L130 34 L137 48 L130 56 Z" fill="#e11d48" />
+          <defs>
+            <linearGradient id="introDrlGrad" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#f6df8c" />
+              <stop offset="35%" stop-color="#ffffff" />
+              <stop offset="50%" stop-color="#e11d48" />
+              <stop offset="65%" stop-color="#ffffff" />
+              <stop offset="100%" stop-color="#f6df8c" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- Sporty Night Edition badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-gold/35 mb-4 backdrop-blur-md">
+        <span class="w-2 h-2 rounded-full bg-crimson animate-ping"></span>
+        <span class="font-mono text-[11px] sm:text-xs uppercase tracking-[0.22em] text-goldLight">
+          Night Edition • Special Tribute
+        </span>
+      </div>
+
+      <!-- Intro Title -->
+      <h1 class="font-display font-black text-3xl sm:text-5xl tracking-tight text-white drop-shadow-[0_4px_24px_rgba(225,29,72,0.45)] leading-tight mb-3">
+        Ada Kejutan Spesial<br />
+        <span class="text-gold-gradient">Untuk Dek Aldi!</span>
+      </h1>
+
+      <p class="text-sm sm:text-base text-zinc-300/90 max-w-md mb-8 leading-relaxed">
+        Siapkan senyummu, nyalakan suasana malam, dan buka kartu ucapan spesial bertema <span class="text-white font-semibold">Honda PCX 160</span> ini.
+      </p>
+
+      <!-- Main Required Button: BUKA UCAPAN -->
+      <button
+        id="btn-open-greeting"
+        type="button"
+        class="btn-cta-glow group inline-flex items-center justify-center gap-3 px-9 sm:px-12 py-4 sm:py-4.5 rounded-full font-display font-extrabold text-sm sm:text-base uppercase tracking-[0.18em] text-white cursor-pointer"
+      >
+        <svg class="w-5 h-5 text-goldLight transition-transform duration-300 group-hover:rotate-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="8" width="18" height="4" rx="1"></rect>
+          <path d="M12 8v13"></path>
+          <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+          <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+        </svg>
+        <span>BUKA UCAPAN</span>
+      </button>
+
+      <!-- Subtle note about audio -->
+      <p class="mt-5 text-[11px] sm:text-xs text-zinc-400 tracking-wide">
+        🔊 Klik tombol untuk membuka kejutan &amp; mengaktifkan suasana perayaan
+      </p>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       STAGE 2: MAIN CELEBRATION EXPERIENCE
+       ===================================================================== -->
+  <div id="main-stage" class="relative z-20 min-h-screen flex flex-col">
+
+    <!-- Top Festive Pennant / Bunting Decoration (responsive SVG) -->
+    <div class="fixed top-0 left-0 right-0 pointer-events-none z-20 overflow-hidden h-14 sm:h-16 opacity-85">
+      <svg class="w-full h-full bunting-sway" viewBox="0 0 1440 80" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Left & right strings -->
+        <path d="M-10 4 Q240 48 520 8" stroke="rgba(212,175,55,0.45)" stroke-width="1.5" />
+        <path d="M920 8 Q1200 48 1450 4" stroke="rgba(212,175,55,0.45)" stroke-width="1.5" />
+        <!-- Left flags (Black, Red, Gold, White) -->
+        <polygon points="10,12 52,18 28,50" fill="#e11d48" opacity="0.88" />
+        <polygon points="62,19 104,24 80,56" fill="#18181b" stroke="#d4af37" stroke-width="1" />
+        <polygon points="116,25 160,28 136,60" fill="#d4af37" opacity="0.9" />
+        <polygon points="172,28 216,29 193,61" fill="#f8fafc" opacity="0.9" />
+        <polygon points="228,28 272,26 250,58" fill="#e11d48" opacity="0.88" />
+        <polygon points="284,25 328,21 307,52" fill="#18181b" stroke="#e11d48" stroke-width="1" />
+        <polygon points="340,20 384,15 364,45" fill="#d4af37" opacity="0.85" />
+        <!-- Right flags -->
+        <polygon points="1056,15 1100,20 1076,46" fill="#d4af37" opacity="0.85" />
+        <polygon points="1112,21 1156,25 1133,52" fill="#18181b" stroke="#e11d48" stroke-width="1" />
+        <polygon points="1168,26 1212,28 1190,58" fill="#e11d48" opacity="0.88" />
+        <polygon points="1224,29 1268,28 1247,61" fill="#f8fafc" opacity="0.9" />
+        <polygon points="1280,28 1324,25 1304,60" fill="#d4af37" opacity="0.9" />
+        <polygon points="1336,24 1378,19 1360,56" fill="#18181b" stroke="#d4af37" stroke-width="1" />
+        <polygon points="1388,18 1430,12 1412,50" fill="#e11d48" opacity="0.88" />
+      </svg>
+    </div>
+
+    <!-- Top Navigation / Quick Controls Header -->
+    <header class="sticky top-0 z-30 w-full px-4 sm:px-8 pt-4 pb-3 flex items-center justify-between gap-2 backdrop-blur-md bg-gradient-to-b from-black/80 via-black/45 to-transparent">
+      <!-- Brand / Event Monogram -->
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-crimson via-crimsonDark to-zinc-900 border border-gold/50 flex items-center justify-center shadow-[0_0_16px_rgba(225,29,72,0.35)] shrink-0">
+          <span class="font-display font-black text-sm text-goldLight">DA</span>
+        </div>
+        <div class="min-w-0">
+          <p class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase truncate">Dek Aldi</p>
+          <p class="font-mono text-[10px] text-goldLight/80 tracking-[0.15em] uppercase truncate">Birthday • PCX 160</p>
+        </div>
+      </div>
+
+      <!-- Right Action Controls: Music ON/OFF & Replay Animation -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          type="button"
+          data-music-toggle
+          class="btn-glass flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-white cursor-pointer"
+          aria-label="Hidupkan atau matikan musik ulang tahun"
+        >
+          <span class="eq-wrap flex items-end gap-[2.5px] h-3.5" aria-hidden="true">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+          </span>
+          <span class="music-label hidden sm:inline">Musik: OFF</span>
+          <span class="music-label-short sm:hidden">OFF</span>
+        </button>
+
+        <button
+          id="btn-replay-top"
+          type="button"
+          class="btn-glass flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-goldLight cursor-pointer"
+          title="Ulangi Animasi Perayaan"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+            <path d="M3 3v5h5"></path>
+          </svg>
+          <span class="hidden sm:inline">Ulang Animasi</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-8 pb-16 flex flex-col items-center">
+
+      <!-- 1. HERO HEADLINE -->
+      <div class="text-center max-w-4xl mx-auto mb-4 sm:mb-6 reveal-item delay-1">
+        <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-crimson/15 border border-crimson/40 mb-3.5">
+          <span class="text-sm">🎉</span>
+          <span class="font-mono text-[11px] sm:text-xs font-bold tracking-[0.2em] uppercase text-goldLight">
+            Special Celebration Edition
+          </span>
+          <span class="text-sm">✨</span>
+        </div>
+
+        <h1 class="font-display font-black text-3xl sm:text-5xl md:text-6xl lg:text-[4rem] tracking-tight leading-[1.08] uppercase drop-shadow-[0_6px_28px_rgba(225,29,72,0.38)]">
+          <span class="text-gold-gradient">HAPPY BIRTHDAY,</span><br class="sm:hidden" />
+          <span class="text-white"> DEK ALDI!</span>
+        </h1>
+      </div>
+
+      <!-- 2. HONDA PCX 160 CINEMATIC NIGHT STAGE (SIDE VIEW, PARKED ON SIDE STAND) -->
+      <section
+        id="pcx-stage-card"
+        class="relative w-full max-w-5xl rounded-3xl overflow-hidden border border-gold/30 shadow-[0_30px_90px_rgba(0,0,0,0.88),0_0_50px_rgba(225,29,72,0.14)] bg-[#060609] mb-8 sm:mb-10 pcx-entrance"
+      >
+        <!-- Cinematic night sky backdrop & abstract distant neon city lights -->
+        <div class="relative w-full overflow-hidden">
+          <!-- Atmospheric top studio rim glow -->
+          <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[78%] h-56 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(246,223,140,0.22),rgba(225,29,72,0.12)_48%,transparent_75%)] blur-2xl rim-breathe"></div>
+            <div id="stage-rim-left" class="absolute top-1/4 -left-16 w-72 h-72 rounded-full bg-white/10 blur-[80px] transition-colors duration-700"></div>
+            <div id="stage-rim-right" class="absolute top-1/4 -right-12 w-80 h-72 rounded-full bg-crimson/25 blur-[90px] transition-colors duration-700"></div>
+            <!-- Abstract night city horizon streak lights -->
+            <div class="hidden sm:block absolute bottom-[27%] left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-gold/25 to-transparent"></div>
+            <div class="absolute bottom-[29%] left-[12%] w-16 h-1 bg-crimson/40 blur-[4px] rounded-full"></div>
+            <div class="absolute bottom-[32%] left-[24%] w-10 h-1 bg-goldLight/35 blur-[3px] rounded-full"></div>
+            <div class="absolute bottom-[30%] right-[16%] w-20 h-1 bg-white/25 blur-[4px] rounded-full"></div>
+            <div class="absolute bottom-[34%] right-[30%] w-12 h-1 bg-crimson/35 blur-[3px] rounded-full"></div>
+          </div>
+
+          <!-- Top-left floating model badge -->
+          <div class="absolute top-3.5 left-4 sm:top-5 sm:left-6 z-20 flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-black/65 border border-gold/40 backdrop-blur-md font-mono text-[10px] sm:text-xs font-bold tracking-[0.16em] text-goldLight uppercase">
+              Honda PCX 160
+            </span>
+            <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/55 border border-white/15 backdrop-blur-md text-[11px] text-zinc-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+              Side Stand Parked
+            </span>
+          </div>
+
+          <!-- Interactive hint top-right -->
+          <button
+            id="btn-answer-back"
+            type="button"
+            class="absolute top-3.5 right-4 sm:top-5 sm:right-6 z-20 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/60 hover:bg-crimson/30 border border-white/20 hover:border-gold/60 backdrop-blur-md text-[10px] sm:text-xs font-medium text-zinc-200 transition cursor-pointer"
+            title="Coba fitur Answer Back Smart Key PCX!"
+          >
+            <svg class="w-3.5 h-3.5 text-goldLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m13 2-2 2.5h3L12 7"></path>
+              <path d="M10 14v-3"></path>
+              <path d="M14 14v-3"></path>
+              <path d="M12 22a8 8 0 0 0 8-8V7l-8-4-8 4v7a8 8 0 0 0 8 8Z"></path>
+            </svg>
+            <span class="hidden sm:inline">Tap Motor: Answer Back</span>
+            <span class="sm:hidden">Smart Key</span>
+          </button>
+
+          <!-- Wet asphalt floor visual layer positioned below the wheels -->
+          <div class="absolute bottom-0 left-0 right-0 h-[25%] asphalt-floor asphalt-texture border-t border-white/10 pointer-events-none"></div>
+
+          <!-- ULTRA-DETAILED HONDA PCX 160 SIDE-VIEW SVG (PARKED ON SIDE STAND)
+               Includes:
+               - Accurate 14" front / 13" rear wheel proportions & 5 Y-split spokes
+               - Front 220mm brake disc + ABS ring + red hydraulic caliper
+               - Telescopic fork, low-slung fender, sharp nose cowl, smoked visor
+               - Signature sweeping PCX handlebar chrome cover + mirror + fuel-tank tunnel
+               - Stepped luxury two-tier seat with red contrast stitching & sleek grab rail
+               - Iconic swept boomerang side trim & rear panel with gold "PCX 160" emblem
+               - Signature X-shaped glowing crimson LED taillight & sharp rear fender
+               - Left-side eSP+ CVT transmission cover, ribbed airbox, rear subtank shock
+               - Angled steel side stand (standar samping) + spring resting squarely on wet asphalt
+               - Volumetric headlight beam, rear crimson glow, and vertical mirror reflection
+          -->
+          <div id="pcx-svg-wrapper" class="relative z-10 w-full pt-10 sm:pt-8 pb-2 cursor-pointer select-none" title="Klik motor untuk fitur Answer Back Honda PCX!">
+            <svg
+              id="honda-pcx-svg"
+              class="w-full h-auto block max-w-full"
+              viewBox="0 0 1100 570"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Motor Honda PCX 160 tampak samping terparkir dengan standar samping di suasana malam"
+            >
+              <defs>
+                <!-- Dynamic Paint Color Gradients (updated smoothly via JS swatch selector) -->
+                <linearGradient id="pcxBodyMain" x1="250" y1="190" x2="880" y2="330" gradientUnits="userSpaceOnUse">
+                  <stop id="bodyStop1" offset="0%" stop-color="#2b2d34" />
+                  <stop id="bodyStop2" offset="28%" stop-color="#17191f" />
+                  <stop id="bodyStop3" offset="58%" stop-color="#24262e" />
+                  <stop id="bodyStop4" offset="82%" stop-color="#121318" />
+                  <stop id="bodyStop5" offset="100%" stop-color="#0b0c10" />
+                </linearGradient>
+
+                <linearGradient id="pcxBodyUpper" x1="260" y1="175" x2="820" y2="255" gradientUnits="userSpaceOnUse">
+                  <stop id="upperStop1" offset="0%" stop-color="#4e525f" />
+                  <stop id="upperStop2" offset="38%" stop-color="#272a33" />
+                  <stop id="upperStop3" offset="75%" stop-color="#383c47" />
+                  <stop id="upperStop4" offset="100%" stop-color="#181920" />
+                </linearGradient>
+
+                <linearGradient id="pcxLowerBoomerang" x1="365" y1="315" x2="830" y2="415" gradientUnits="userSpaceOnUse">
+                  <stop id="boomStop1" offset="0%" stop-color="#3c404b" />
+                  <stop id="boomStop2" offset="45%" stop-color="#202229" />
+                  <stop id="boomStop3" offset="100%" stop-color="#131419" />
+                </linearGradient>
+
+                <!-- Sporty accent stripe gradient -->
+                <linearGradient id="pcxAccentStripe" x1="530" y1="290" x2="860" y2="225" gradientUnits="userSpaceOnUse">
+                  <stop id="stripeStop1" offset="0%" stop-color="#e11d48" stop-opacity="0" />
+                  <stop id="stripeStop2" offset="35%" stop-color="#e11d48" />
+                  <stop id="stripeStop3" offset="80%" stop-color="#f43f5e" />
+                  <stop id="stripeStop4" offset="100%" stop-color="#d4af37" />
+                </linearGradient>
+
+                <!-- Metallic gold gradient for emblems, subtank & badges -->
+                <linearGradient id="metalGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#fff0b3" />
+                  <stop offset="35%" stop-color="#d4af37" />
+                  <stop offset="70%" stop-color="#9a7215" />
+                  <stop offset="100%" stop-color="#f6df8c" />
+                </linearGradient>
+
+                <!-- Chrome / brushed handlebar & fork stanchion gradient -->
+                <linearGradient id="chromeMetal" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#f1f5f9" />
+                  <stop offset="35%" stop-color="#94a3b8" />
+                  <stop offset="55%" stop-color="#e2e8f0" />
+                  <stop offset="85%" stop-color="#475569" />
+                  <stop offset="100%" stop-color="#cbd5e1" />
+                </linearGradient>
+
+                <!-- Satin black CVT & plastic matte textures -->
+                <linearGradient id="cvtMetal" x1="585" y1="360" x2="795" y2="432" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#3f434f" />
+                  <stop offset="40%" stop-color="#22252d" />
+                  <stop offset="78%" stop-color="#17191f" />
+                  <stop offset="100%" stop-color="#2b2e38" />
+                </linearGradient>
+
+                <linearGradient id="mattePlastic" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#26282e" />
+                  <stop offset="50%" stop-color="#141519" />
+                  <stop offset="100%" stop-color="#0b0c0e" />
+                </linearGradient>
+
+                <!-- Smoked windscreen visor gradient -->
+                <linearGradient id="smokedVisor" x1="275" y1="130" x2="415" y2="230" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#384152" stop-opacity="0.72" />
+                  <stop offset="30%" stop-color="#0f1118" stop-opacity="0.88" />
+                  <stop offset="65%" stop-color="#1e2430" stop-opacity="0.80" />
+                  <stop offset="100%" stop-color="#090a0d" stop-opacity="0.96" />
+                </linearGradient>
+
+                <!-- Luxury seat leather gradient -->
+                <linearGradient id="seatLeather" x1="520" y1="190" x2="800" y2="265" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#363841" />
+                  <stop offset="28%" stop-color="#1a1b20" />
+                  <stop offset="62%" stop-color="#292b33" />
+                  <stop offset="100%" stop-color="#111216" />
+                </linearGradient>
+
+                <!-- Tire rubber radial gradient -->
+                <radialGradient id="tireRubber" cx="50%" cy="50%" r="50%">
+                  <stop offset="66%" stop-color="#09090b" />
+                  <stop offset="82%" stop-color="#1f2127" />
+                  <stop offset="93%" stop-color="#111216" />
+                  <stop offset="100%" stop-color="#050507" />
+                </radialGradient>
+
+                <!-- Gunmetal alloy rim gradient -->
+                <radialGradient id="rimHubGrad" cx="45%" cy="40%" r="58%">
+                  <stop offset="0%" stop-color="#525663" />
+                  <stop offset="55%" stop-color="#262830" />
+                  <stop offset="100%" stop-color="#101116" />
+                </radialGradient>
+
+                <!-- Volumetric Headlight Beam Gradient -->
+                <linearGradient id="headlightBeam" x1="258" y1="248" x2="0" y2="395" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#f0f9ff" stop-opacity="0.78" />
+                  <stop offset="22%" stop-color="#bae6fd" stop-opacity="0.34" />
+                  <stop offset="58%" stop-color="#f6df8c" stop-opacity="0.10" />
+                  <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+                </linearGradient>
+
+                <!-- Rear LED Taillight Volumetric Glow -->
+                <radialGradient id="tailRedGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ff2a55" stop-opacity="0.92" />
+                  <stop offset="35%" stop-color="#e11d48" stop-opacity="0.38" />
+                  <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+                </radialGradient>
+
+                <!-- Ground shadow beneath motorcycle -->
+                <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#000000" stop-opacity="0.95" />
+                  <stop offset="65%" stop-color="#000000" stop-opacity="0.70" />
+                  <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+                </radialGradient>
+
+                <!-- Reflection fade mask on wet asphalt -->
+                <linearGradient id="reflFade" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.30" />
+                  <stop offset="55%" stop-color="#ffffff" stop-opacity="0.08" />
+                  <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+                </linearGradient>
+                <mask id="asphaltMask">
+                  <rect x="100" y="490" width="900" height="80" fill="url(#reflFade)" />
+                </mask>
+
+                <!-- Soft bloom filters -->
+                <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+
+                <filter id="glowHeavy" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="14" />
+                </filter>
+
+                <filter id="blurReflection" x="-10%" y="-10%" width="120%" height="120%">
+                  <feGaussianBlur stdDeviation="2.6" />
+                </filter>
+
+                <!-- Reusable Honda PCX 5 Y-split spoke wheel assembly (center 0,0) -->
+                <g id="pcx-spokes">
+                  <!-- Pair 1 -->
+                  <path d="M-4 -14 L-11 -59 L-4 -60 L2 -14 Z" fill="#2e313b" stroke="#525663" stroke-width="0.6" />
+                  <path d="M4 -14 L15 -57 L8 -59 L-2 -14 Z" fill="#1e2027" stroke="#474b57" stroke-width="0.6" />
+                  <!-- Pair 2 -->
+                  <path d="M12 -8 L52 -29 L55 -22 L14 -2 Z" fill="#2e313b" stroke="#525663" stroke-width="0.6" />
+                  <path d="M14 -1 L57 -5 L55 3 L12 6 Z" fill="#1e2027" stroke="#474b57" stroke-width="0.6" />
+                  <!-- Pair 3 -->
+                  <path d="M11 9 L42 43 L35 48 L5 13 Z" fill="#2e313b" stroke="#525663" stroke-width="0.6" />
+                  <path d="M5 13 L18 56 L11 59 L-2 14 Z" fill="#1e2027" stroke="#474b57" stroke-width="0.6" />
+                  <!-- Pair 4 -->
+                  <path d="M-5 13 L-28 52 L-35 47 L-11 9 Z" fill="#2e313b" stroke="#525663" stroke-width="0.6" />
+                  <path d="M-12 7 L-52 31 L-56 24 L-14 0 Z" fill="#1e2027" stroke="#474b57" stroke-width="0.6" />
+                  <!-- Pair 5 -->
+                  <path d="M-13 -3 L-56 -16 L-54 -24 L-11 -9 Z" fill="#2e313b" stroke="#525663" stroke-width="0.6" />
+                  <path d="M-10 -10 L-41 -44 L-34 -49 L-5 -13 Z" fill="#1e2027" stroke="#474b57" stroke-width="0.6" />
+                </g>
+              </defs>
+
+              <!-- 1. AMBIENT STAGE LIGHT CONES (BACK) -->
+              <!-- Rear crimson rim light spreading across wet night floor -->
+              <ellipse class="pcx-tail-glow" cx="892" cy="242" rx="95" ry="72" fill="url(#tailRedGlow)" opacity="0.72" />
+              <ellipse class="pcx-tail-glow" cx="888" cy="492" rx="145" ry="18" fill="url(#tailRedGlow)" opacity="0.45" />
+
+              <!-- Headlight Volumetric Beam fanning left onto wet asphalt -->
+              <g class="pcx-beam" opacity="0.92">
+                <polygon points="256,238 0,320 0,535 280,468" fill="url(#headlightBeam)" />
+                <polygon points="258,246 0,418 0,492 252,440" fill="url(#headlightBeam)" opacity="0.55" />
+                <!-- Asphalt glare pool from LED beam -->
+                <ellipse cx="135" cy="494" rx="155" ry="16" fill="#e0f2fe" opacity="0.16" filter="url(#glowHeavy)" />
+              </g>
+
+              <!-- 2. GROUND CONTACT SHADOWS (GROUND PLANE Y = 490) -->
+              <ellipse cx="552" cy="493" rx="348" ry="16" fill="url(#groundShadow)" />
+              <!-- Front tire tight contact shadow -->
+              <ellipse cx="306" cy="491" rx="68" ry="7" fill="#000000" opacity="0.95" />
+              <!-- Rear tire tight contact shadow -->
+              <ellipse cx="778" cy="491" rx="72" ry="8" fill="#000000" opacity="0.95" />
+              <!-- Side stand footpad contact shadow (proving firm ground contact!) -->
+              <ellipse cx="446" cy="492" rx="20" ry="4.5" fill="#000000" opacity="0.98" />
+
+              <!-- 3. WET ASPHALT MIRROR REFLECTION OF HONDA PCX -->
+              <g mask="url(#asphaltMask)" filter="url(#blurReflection)">
+                <use href="#pcx-motorcycle-body" transform="translate(0, 980) scale(1, -1)" opacity="0.72" />
+              </g>
+
+              <!-- Ground line highlight -->
+              <line x1="80" y1="490" x2="1020" y2="490" stroke="url(#metalGold)" stroke-width="0.9" opacity="0.22" />
+
+              <!-- 4. COMPLETE HONDA PCX 160 MOTORCYCLE GROUP (LEFT SIDE PROFILE, FACING LEFT) -->
+              <g id="pcx-motorcycle-body">
+
+                <!-- 4A. TUCKED CENTER STAND (UNDER BELLY, FOLDED) -->
+                <path
+                  d="M560 434 L618 441 C624 442 628 440 630 436 L568 429 Z"
+                  fill="#121318"
+                  stroke="#32353f"
+                  stroke-width="1"
+                />
+
+                <!-- 4B. FRONT WHEEL (14" — 110/70-14, Center: 306, 396, Outer R: 94) -->
+                <g transform="translate(306, 396)">
+                  <!-- Tire rubber -->
+                  <circle r="94" fill="url(#tireRubber)" />
+                  <!-- Subtle tire sidewall tread grooves -->
+                  <circle r="86" fill="none" stroke="#2c303a" stroke-width="1.2" stroke-dasharray="14 8" opacity="0.55" />
+                  <circle r="76" fill="none" stroke="#0d0e12" stroke-width="1.6" />
+                  <!-- Rim outer lip (gunmetal + gold racing pinstripe) -->
+                  <circle r="63" fill="none" stroke="#2b2e37" stroke-width="7" />
+                  <circle r="65.8" fill="none" stroke="url(#metalGold)" stroke-width="1.6" opacity="0.88" />
+                  <circle r="59.5" fill="#07080a" />
+                  <!-- 5 Y-Split Honda PCX alloy spokes -->
+                  <use href="#pcx-spokes" />
+                  <!-- 220mm Left-Side Hydraulic Disc Brake Rotor (with cooling slots) -->
+                  <circle r="41" fill="none" stroke="#94a3b8" stroke-width="8.5" opacity="0.86" />
+                  <circle r="41" fill="none" stroke="#cbd5e1" stroke-width="8.5" stroke-dasharray="3.5 5.5" opacity="0.4" />
+                  <circle r="35" fill="none" stroke="#1f232c" stroke-width="2" />
+                  <!-- Gold inner brake disc carrier -->
+                  <circle r="31" fill="none" stroke="#b48a28" stroke-width="4" opacity="0.8" />
+                  <!-- ABS slotted tone ring -->
+                  <circle r="24" fill="none" stroke="#cbd5e1" stroke-width="3.2" stroke-dasharray="3 3" opacity="0.72" />
+                  <!-- Disc mounting bolts -->
+                  <circle cx="0" cy="-31" r="2.2" fill="#e2e8f0" />
+                  <circle cx="29.5" cy="-9.6" r="2.2" fill="#e2e8f0" />
+                  <circle cx="18.2" cy="25.1" r="2.2" fill="#e2e8f0" />
+                  <circle cx="-18.2" cy="25.1" r="2.2" fill="#e2e8f0" />
+                  <circle cx="-29.5" cy="-9.6" r="2.2" fill="#e2e8f0" />
+                  <!-- Center axle hub -->
+                  <circle r="16" fill="url(#rimHubGrad)" stroke="#64748b" stroke-width="1.2" />
+                  <circle r="7" fill="#cbd5e1" />
+                  <circle r="3.5" fill="#1e293b" />
+                  <!-- Front wheel valve stem -->
+                  <rect x="-2" y="51" width="4" height="8" rx="1" fill="#d4af37" />
+                </g>
+
+                <!-- 4C. REAR WHEEL (13" — 130/70-13, Center: 778, 397, Outer R: 93) -->
+                <g transform="translate(778, 397)">
+                  <!-- Chunkier PCX 160 rear tire -->
+                  <circle r="93" fill="url(#tireRubber)" />
+                  <circle r="84" fill="none" stroke="#2c303a" stroke-width="1.4" stroke-dasharray="16 9" opacity="0.52" />
+                  <circle r="72" fill="none" stroke="#0d0e12" stroke-width="1.8" />
+                  <!-- 13" Rim lip with gold accent pinstripe -->
+                  <circle r="57" fill="none" stroke="#2b2e37" stroke-width="7" />
+                  <circle r="60" fill="none" stroke="url(#metalGold)" stroke-width="1.6" opacity="0.88" />
+                  <circle r="53.5" fill="#07080a" />
+                  <!-- Scaled spokes for 13" rear rim -->
+                  <use href="#pcx-spokes" transform="scale(0.90)" />
+                  <!-- Rear wheel hub -->
+                  <circle r="15" fill="url(#rimHubGrad)" stroke="#475569" stroke-width="1" />
+                  <!-- Tire valve stem -->
+                  <rect x="44" y="-3" width="8" height="4" rx="1" transform="rotate(28)" fill="#d4af37" />
+                </g>
+
+                <!-- 4D. REAR INNER HUGGER / FENDER & UNDERTAIL -->
+                <path
+                  d="M668 336 C684 294 726 266 782 276 C815 282 848 300 864 326 L854 333 C834 306 802 292 770 288 C726 283 694 306 678 340 Z"
+                  fill="url(#mattePlastic)"
+                />
+                <!-- Rear sporty fender & license plate bracket -->
+                <path
+                  d="M824 258 L874 268 L924 344 C927 349 923 354 918 352 L898 342 L858 292 L822 274 Z"
+                  fill="#121318"
+                  stroke="#2e313a"
+                  stroke-width="1"
+                />
+                <!-- Mini rear plate tip (subtle side angle) -->
+                <path d="M895 310 L926 356 L921 359 L890 313 Z" fill="#1f2128" stroke="#64748b" stroke-width="0.6" />
+                <!-- Red rear reflector tab -->
+                <rect x="899" y="324" width="6" height="12" rx="1.5" transform="rotate(-32 899 324)" fill="#e11d48" />
+                <!-- Rear fender LED plate light & right turn stalk edge -->
+                <circle cx="888" cy="296" r="2.2" fill="#f8fafc" opacity="0.85" />
+                <ellipse class="pcx-blinker" cx="876" cy="278" rx="6" ry="3.5" fill="#fbbf24" opacity="0" filter="url(#glowSoft)" />
+
+                <!-- 4E. LEFT ENGINE, eSP+ CVT COVER & AIR FILTER BOX -->
+                <!-- Air filter box tucked above CVT -->
+                <path
+                  d="M626 354 C628 338 644 330 676 328 L724 326 C738 326 746 334 745 348 L740 364 L624 366 Z"
+                  fill="url(#mattePlastic)"
+                  stroke="#363945"
+                  stroke-width="1"
+                />
+                <!-- Ribbed detail lines on airbox -->
+                <path d="M645 340 L725 338 M643 348 L727 346 M641 356 L724 354" stroke="#2c303a" stroke-width="1.4" stroke-linecap="round" />
+
+                <!-- Elongated Honda eSP+ CVT (V-Matic) Transmission Crankcase Cover -->
+                <path
+                  d="M578 396 C576 368 596 354 630 356 C666 359 714 368 756 366 C782 365 802 378 801 397 C800 417 781 428 754 426 C714 423 676 420 638 429 C600 437 580 422 578 396 Z"
+                  fill="url(#cvtMetal)"
+                  stroke="#525666"
+                  stroke-width="1.2"
+                />
+                <!-- Sculpted metallic CVT cover inner recess -->
+                <path
+                  d="M594 396 C594 378 612 369 638 371 C664 374 712 380 744 379 C764 379 778 386 777 397 C776 408 764 414 744 413 C712 411 666 409 636 416 C610 422 594 412 594 396 Z"
+                  fill="#171920"
+                  stroke="#3c404e"
+                  stroke-width="1"
+                />
+                <!-- Front variator cooling duct louvers -->
+                <rect x="604" y="388" width="24" height="16" rx="6" fill="#0d0e12" stroke="#363945" stroke-width="0.9" />
+                <line x1="609" y1="392" x2="623" y2="392" stroke="#475569" stroke-width="1.2" />
+                <line x1="609" y1="396" x2="623" y2="396" stroke="#475569" stroke-width="1.2" />
+                <line x1="609" y1="400" x2="623" y2="400" stroke="#475569" stroke-width="1.2" />
+                <!-- CVT perimeter bolts & rear axle nut -->
+                <circle cx="778" cy="397" r="8" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" />
+                <circle cx="778" cy="397" r="4" fill="#334155" />
+                <circle cx="645" cy="364" r="1.8" fill="#94a3b8" />
+                <circle cx="696" cy="370" r="1.8" fill="#94a3b8" />
+                <circle cx="744" cy="372" r="1.8" fill="#94a3b8" />
+                <circle cx="644" cy="422" r="1.8" fill="#94a3b8" />
+                <circle cx="702" cy="418" r="1.8" fill="#94a3b8" />
+                <!-- Subtle "eSP+" engraved badge -->
+                <text x="670" y="401" font-family="Montserrat, sans-serif" font-weight="800" font-size="11" letter-spacing="0.06em" fill="#94a3b8" opacity="0.82">eSP+</text>
+
+                <!-- 4F. DUAL REAR SUBTANK SHOCK ABSORBER (GOLD CANISTER + CRIMSON SPRING) -->
+                <g>
+                  <!-- Piggyback Gold Subtank Reservoir (signature RoadSync luxury touch!) -->
+                  <rect x="742" y="280" width="14" height="30" rx="6" transform="rotate(14 742 280)" fill="url(#metalGold)" stroke="#78350f" stroke-width="0.7" />
+                  <circle cx="752" cy="285" r="3" fill="#e11d48" />
+                  <!-- Main angled shock shaft -->
+                  <line x1="726" y1="285" x2="764" y2="376" stroke="#cbd5e1" stroke-width="5.5" stroke-linecap="round" />
+                  <!-- Upper mount -->
+                  <rect x="719" y="281" width="18" height="12" rx="4" transform="rotate(22 719 281)" fill="#1f222a" stroke="#64748b" stroke-width="0.8" />
+                  <!-- Sporty Crimson Red Coil Spring -->
+                  <path
+                    d="M724 300 L744 294 M728 310 L748 304 M732 320 L752 314 M736 330 L756 324 M740 340 L760 334 M744 350 L764 344 M748 360 L768 354"
+                    stroke="#e11d48"
+                    stroke-width="4.4"
+                    stroke-linecap="round"
+                  />
+                  <!-- Spring bottom gold collar -->
+                  <rect x="750" y="361" width="21" height="7" rx="2.5" transform="rotate(-18 750 361)" fill="url(#metalGold)" />
+                  <circle cx="764" cy="376" r="4.5" fill="#1e293b" stroke="#94a3b8" stroke-width="1" />
+                </g>
+
+                <!-- 4G. TELESCOPIC FRONT FORK, CALIPER & FRONT FENDER -->
+                <!-- Chrome upper stanchion tube -->
+                <line x1="382" y1="264" x2="342" y2="334" stroke="url(#chromeMetal)" stroke-width="10.5" stroke-linecap="round" />
+                <!-- Matte black lower fork slider -->
+                <path
+                  d="M348 326 L313 398 L297 392 L331 319 C334 314 349 321 348 326 Z"
+                  fill="#191b22"
+                  stroke="#474c5a"
+                  stroke-width="1"
+                />
+                <!-- Front Axle Bolt -->
+                <circle cx="306" cy="396" r="6" fill="#cbd5e1" stroke="#334155" stroke-width="1" />
+                <!-- Sporty Red Hydraulic Brake Caliper (left side behind fork!) -->
+                <path
+                  d="M332 384 L350 374 C355 372 359 380 356 392 L348 408 C345 413 338 411 334 405 L331 391 Z"
+                  fill="#e11d48"
+                  stroke="#fda4af"
+                  stroke-width="0.7"
+                />
+                <circle cx="343" cy="390" r="2.2" fill="#e2e8f0" />
+                <circle cx="341" cy="401" r="2.2" fill="#e2e8f0" />
+
+                <!-- Sleek Sculpted Front Mudguard / Fender (wraps tightly over 14" wheel) -->
+                <path
+                  d="M216 346 C236 308 274 286 318 286 C356 286 382 308 394 348 L368 354 C357 328 340 318 318 320 C292 322 260 330 226 350 Z"
+                  fill="url(#pcxBodyUpper)"
+                  stroke="#525663"
+                  stroke-width="0.9"
+                />
+                <!-- Fender rear dark extension -->
+                <path
+                  d="M352 320 C368 328 380 342 394 348 L398 370 C384 366 372 356 364 344 Z"
+                  fill="#101116"
+                />
+                <!-- Subtle crimson edge accent on fender -->
+                <path d="M230 338 C256 312 290 296 328 296" stroke="#e11d48" stroke-width="1.4" stroke-linecap="round" opacity="0.65" />
+
+                <!-- 4H. MAIN INNER CHASSIS, CENTER FUEL TUNNEL & FLOORBOARD -->
+                <!-- Center raised spine / fuel tank tunnel (SIGNATURE HONDA PCX FEATURE!) -->
+                <path
+                  d="M402 246 L448 258 L466 292 C476 302 504 300 526 288 L560 250 L608 262 L620 356 L608 408 L452 406 L378 336 Z"
+                  fill="#14151a"
+                  stroke="#2a2d36"
+                  stroke-width="1"
+                />
+                <!-- Fuel cap cover accent on raised tunnel -->
+                <path d="M478 294 C490 296 508 294 520 288" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" />
+
+                <!-- Angled Footboard & Rubber Grip Pads -->
+                <path
+                  d="M380 332 L456 398 L602 400 L606 410 L452 410 L370 340 Z"
+                  fill="#1c1e24"
+                  stroke="#3b3f4b"
+                  stroke-width="0.9"
+                />
+                <!-- Silver anti-slip step floor trim garnish -->
+                <path d="M398 346 L450 392 L584 394" stroke="url(#chromeMetal)" stroke-width="1.6" opacity="0.55" stroke-dasharray="14 6" />
+
+                <!-- 4I. SIGNATURE HONDA PCX 160 SWEEPING LOWER SIDE SKIRT / BOOMERANG -->
+                <path
+                  d="M364 338 L442 404 C458 416 476 418 504 416 L604 414 L636 358 C646 340 658 326 680 318 L660 342 L614 432 C608 438 594 438 564 436 L452 432 C432 430 416 420 400 402 L352 350 Z"
+                  fill="url(#pcxLowerBoomerang)"
+                  stroke="#525663"
+                  stroke-width="0.8"
+                />
+                <!-- Underbelly flat matte pan -->
+                <path
+                  d="M424 426 L464 434 L608 436 L604 441 L460 440 L422 431 Z"
+                  fill="#0b0c0f"
+                />
+
+                <!-- 4J. FRONT FAIRING, NOSE COWL, HEADLIGHT DRL & SMOKED VISOR -->
+                <!-- Main side front nose cowl -->
+                <path
+                  d="M254 242 C258 220 278 198 308 186 C348 171 398 174 422 196 L440 242 C436 266 422 288 408 310 L388 340 L368 332 C376 310 374 288 358 278 C328 262 286 258 258 256 Z"
+                  fill="url(#pcxBodyMain)"
+                  stroke="#4b4f5e"
+                  stroke-width="0.9"
+                />
+                <!-- Upper glossy shoulder contour line on front cowl -->
+                <path
+                  d="M266 226 C296 200 348 184 416 196 L422 208 C356 196 306 212 268 234 Z"
+                  fill="url(#pcxBodyUpper)"
+                  opacity="0.9"
+                />
+                <!-- Crisp Crimson Sport Accent on Front Apron -->
+                <path
+                  d="M312 252 C348 258 378 278 398 308"
+                  stroke="#e11d48"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity="0.88"
+                />
+                <!-- Small side air duct recess -->
+                <path d="M358 222 L404 226 L396 246 L354 236 Z" fill="#0d0e13" stroke="#363945" stroke-width="0.8" />
+                <!-- Subtle Chrome/Gold Honda Wing Emblem on front cowl -->
+                <path
+                  d="M348 214 C354 210 364 208 372 207 C366 212 360 215 352 216 Z"
+                  fill="url(#metalGold)"
+                  opacity="0.9"
+                />
+
+                <!-- Signature Sharp Swept-Back Honda PCX LED Headlight & DRL Eyebrow -->
+                <g class="pcx-drl-glow" filter="url(#glowSoft)">
+                  <!-- Outer crisp white DRL blade -->
+                  <path
+                    d="M254 242 C276 224 316 204 358 194 L366 198 C326 210 288 228 258 248 Z"
+                    fill="#f8fafc"
+                  />
+                  <!-- Inner electric LED headlight optics -->
+                  <path
+                    d="M255 247 C272 238 296 232 324 236 L316 248 C294 248 272 251 258 254 Z"
+                    fill="#e0f2fe"
+                  />
+                </g>
+                <!-- Front blinker amber LED pulse (for Answer Back effect!) -->
+                <path
+                  class="pcx-blinker"
+                  d="M300 208 L340 198 L334 204 L296 214 Z"
+                  fill="#fbbf24"
+                  opacity="0"
+                  filter="url(#glowSoft)"
+                />
+
+                <!-- Tall Swept-Back Smoked Windshield / Visor (PCX Signature!) -->
+                <path
+                  d="M286 192 C318 164 366 138 416 132 C419 132 421 135 420 139 L404 186 C380 180 342 184 304 198 Z"
+                  fill="url(#smokedVisor)"
+                  stroke="rgba(226,232,240,0.42)"
+                  stroke-width="1.2"
+                />
+                <!-- Specular sky reflection streak across visor -->
+                <path
+                  d="M308 186 C336 164 374 146 408 139"
+                  stroke="rgba(255,255,255,0.48)"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+
+                <!-- 4K. CHROME / GUNMETAL HANDLEBAR COVER & MIRROR -->
+                <!-- Handlebar riser cover (iconic PCX cruiser style!) -->
+                <path
+                  d="M396 184 C402 162 422 150 442 152 C450 153 456 160 454 166 L422 188 Z"
+                  fill="url(#chromeMetal)"
+                  stroke="#334155"
+                  stroke-width="0.9"
+                />
+                <!-- Handlebar grip, switchgear & left brake lever -->
+                <rect x="442" y="154" width="38" height="10" rx="5" transform="rotate(14 442 154)" fill="#18191f" stroke="#475569" stroke-width="0.8" />
+                <path d="M440 165 C430 168 416 171 404 169" stroke="#cbd5e1" stroke-width="2.6" stroke-linecap="round" />
+                <!-- Tall black aerodynamic mirror stalk & angled housing -->
+                <path
+                  d="M424 152 C416 134 406 118 394 106"
+                  stroke="#181920"
+                  stroke-width="4.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M360 100 C362 92 384 88 399 93 C408 96 409 108 398 112 C384 116 364 113 360 105 Z"
+                  fill="#191b22"
+                  stroke="#525663"
+                  stroke-width="1.1"
+                />
+                <!-- Subtle edge reflection on mirror back -->
+                <path d="M366 96 C378 92 392 92 400 95" stroke="rgba(255,255,255,0.45)" stroke-width="1" stroke-linecap="round" />
+
+                <!-- 4L. SCULPTED REAR BODY PANEL, EMBOSS LINES & PCX 160 GOLD EMBLEM -->
+                <!-- Main flowing rear side fairing -->
+                <path
+                  d="M524 276 C546 250 584 242 630 236 L810 208 C846 206 870 214 878 228 L866 262 C856 270 834 276 804 282 L680 318 C652 326 632 342 618 364 L548 340 L520 302 Z"
+                  fill="url(#pcxBodyMain)"
+                  stroke="#4b4f5e"
+                  stroke-width="0.9"
+                />
+                <!-- Upper rear panel specular sheen -->
+                <path
+                  d="M562 246 L818 210 C844 208 864 214 872 224 L848 232 C806 238 690 256 594 268 Z"
+                  fill="url(#pcxBodyUpper)"
+                  opacity="0.88"
+                />
+                <!-- Sculpted aerodynamic crease / character line -->
+                <path
+                  d="M548 312 C628 292 738 264 866 236"
+                  stroke="rgba(255,255,255,0.22)"
+                  stroke-width="1.6"
+                  fill="none"
+                />
+                <!-- Sporty Crimson & Gold Speed Decal Streak -->
+                <path
+                  d="M564 316 C650 294 748 268 862 238 L856 245 C750 275 654 300 570 320 Z"
+                  fill="url(#pcxAccentStripe)"
+                />
+                <!-- 3D Raised Metallic Gold "PCX 160" Emblem -->
+                <g transform="translate(692, 260) rotate(-7)">
+                  <text
+                    x="0"
+                    y="0"
+                    font-family="Montserrat, sans-serif"
+                    font-weight="900"
+                    font-style="italic"
+                    font-size="18.5"
+                    letter-spacing="0.09em"
+                    fill="url(#metalGold)"
+                    stroke="#451a03"
+                    stroke-width="0.4"
+                  >PCX</text>
+                  <text
+                    x="46"
+                    y="-1"
+                    font-family="Montserrat, sans-serif"
+                    font-weight="800"
+                    font-style="italic"
+                    font-size="11.5"
+                    letter-spacing="0.06em"
+                    fill="#f8fafc"
+                    opacity="0.92"
+                  >160</text>
+                </g>
+
+                <!-- Folded Satin Silver Passenger Footrest (Pillion Peg) -->
+                <g transform="translate(604, 344)">
+                  <rect x="0" y="0" width="38" height="10" rx="5" transform="rotate(-14)" fill="#2a2d36" stroke="#64748b" stroke-width="0.9" />
+                  <circle cx="5" cy="4" r="2.6" fill="#cbd5e1" />
+                </g>
+
+                <!-- 4M. SIGNATURE X-SHAPED GLOWING CRIMSON LED TAILLIGHT -->
+                <g class="pcx-tail-glow" filter="url(#glowSoft)">
+                  <path
+                    d="M876 226 L866 254 L852 252 L862 224 Z"
+                    fill="#9f1239"
+                  />
+                  <!-- Signature glowing X-edge profile -->
+                  <path
+                    d="M874 226 L868 242 L855 239 L862 227 Z"
+                    fill="#ff2e58"
+                  />
+                  <path
+                    d="M869 242 L864 256 L852 253 L857 240 Z"
+                    fill="#ff2e58"
+                  />
+                </g>
+
+                <!-- 4N. SLEEK INTEGRATED GRAB RAIL (BEHEL BELAKANG) -->
+                <path
+                  d="M782 199 C816 196 854 198 874 210 C879 213 878 220 871 221 C854 216 824 210 788 210 Z"
+                  fill="#23262f"
+                  stroke="#64748b"
+                  stroke-width="0.9"
+                />
+                <path d="M792 201 C822 198 852 201 869 211" stroke="rgba(255,255,255,0.38)" stroke-width="1" stroke-linecap="round" />
+
+                <!-- 4O. LUXURY STEPPED TWO-TIER SEAT (WITH RED CONTRAST STITCHING) -->
+                <path
+                  d="M506 246 C514 232 544 232 574 236 C600 240 618 232 630 218 C640 206 654 202 688 198 C734 192 786 190 818 196 C830 198 836 204 834 210 L812 212 C754 216 668 232 612 246 C572 254 534 256 506 246 Z"
+                  fill="url(#seatLeather)"
+                  stroke="#475569"
+                  stroke-width="0.9"
+                />
+                <!-- Seat upper soft rim highlight -->
+                <path
+                  d="M518 238 C550 232 590 238 614 226 C634 212 652 204 696 199 C740 194 786 192 818 197"
+                  stroke="rgba(255,255,255,0.22)"
+                  stroke-width="1.3"
+                  fill="none"
+                />
+                <!-- Sporty Crimson-Red Contrast Double-Stitching -->
+                <path
+                  d="M532 244 C568 248 606 244 630 228 C646 216 668 210 712 206 L810 202"
+                  stroke="#e11d48"
+                  stroke-width="1.4"
+                  stroke-dasharray="4 3"
+                  fill="none"
+                  opacity="0.92"
+                />
+
+                <!-- 4P. SIDE STAND (STANDAR SAMPING) — CLEAR, REALISTIC & GROUNDED -->
+                <g id="side-stand">
+                  <!-- Heavy-duty frame mounting bracket beneath left belly -->
+                  <rect x="478" y="426" width="18" height="12" rx="3" fill="#181920" stroke="#475569" stroke-width="0.9" />
+                  <circle cx="486" cy="432" r="3.2" fill="#cbd5e1" stroke="#334155" stroke-width="0.8" />
+                  <!-- Return spring coil -->
+                  <path
+                    d="M495 432 L487 439 L492 442 L483 449 L488 452 L479 459 L483 462 L471 468"
+                    stroke="#94a3b8"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                  <!-- Forged steel side stand leg angled forward-downward to asphalt -->
+                  <path
+                    d="M482 432 L442 488 L452 488 L491 433 Z"
+                    fill="#16181e"
+                    stroke="#525663"
+                    stroke-width="1"
+                  />
+                  <!-- Subtle metallic highlight along upper stand edge -->
+                  <line x1="484" y1="434" x2="446" y2="487" stroke="#94a3b8" stroke-width="1.1" opacity="0.65" />
+                  <!-- Small ergonomic kick-down toe tab -->
+                  <path
+                    d="M464 468 L448 475"
+                    stroke="#2a2d36"
+                    stroke-width="4.5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M464 468 L448 475"
+                    stroke="#cbd5e1"
+                    stroke-width="1.2"
+                    stroke-linecap="round"
+                    opacity="0.7"
+                  />
+                  <!-- Flat steel base footpad sitting firmly on asphalt ground line y=490 -->
+                  <path
+                    d="M432 487 L462 487 L459 492 L434 492 Z"
+                    fill="#0f1014"
+                    stroke="#64748b"
+                    stroke-width="0.9"
+                  />
+                </g>
+
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Bottom Interactive Control Bar inside Motorcycle Showcase -->
+        <div class="relative z-20 px-4 sm:px-6 py-3.5 bg-zinc-950/90 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+          <!-- Paint Color Selector (matches Black, Red, White, Gold theme!) -->
+          <div class="flex items-center gap-2 sm:gap-2.5 flex-wrap">
+            <span class="font-mono text-[10px] sm:text-xs text-zinc-400 uppercase tracking-wider mr-1">Warna PCX:</span>
+            <button
+              type="button"
+              data-pcx-color="black"
+              class="swatch-btn active flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/20 bg-zinc-900 text-[11px] font-medium text-white cursor-pointer transition"
+            >
+              <span class="w-3 h-3 rounded-full bg-zinc-800 border border-goldLight/60"></span>
+              <span>Matte Black</span>
+            </button>
+            <button
+              type="button"
+              data-pcx-color="red"
+              class="swatch-btn flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/20 bg-zinc-900 text-[11px] font-medium text-white cursor-pointer transition"
+            >
+              <span class="w-3 h-3 rounded-full bg-crimson border border-white/40"></span>
+              <span>Majestic Red</span>
+            </button>
+            <button
+              type="button"
+              data-pcx-color="white"
+              class="swatch-btn flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/20 bg-zinc-900 text-[11px] font-medium text-white cursor-pointer transition"
+            >
+              <span class="w-3 h-3 rounded-full bg-slate-100 border border-zinc-400"></span>
+              <span>Pearl White</span>
+            </button>
+          </div>
+
+          <!-- Headlight / Beam toggle -->
+          <button
+            id="btn-lights-toggle"
+            type="button"
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gold/40 bg-gold/10 hover:bg-gold/20 text-[11px] sm:text-xs font-semibold text-goldLight transition cursor-pointer"
+          >
+            <span id="lights-dot" class="w-2 h-2 rounded-full bg-sky-300 shadow-[0_0_8px_#7dd3fc]"></span>
+            <span id="lights-label">Lampu LED: ON</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3. BIRTHDAY GREETING MESSAGE CARD -->
+      <section class="relative w-full max-w-3xl mx-auto glass-premium rounded-3xl p-6 sm:p-10 md:p-12 overflow-hidden reveal-item delay-2">
+        <!-- Decorative Gold Corner Flourishes -->
+        <div class="absolute top-3 left-3 w-7 h-7 border-t-2 border-l-2 border-gold/60 rounded-tl-lg pointer-events-none"></div>
+        <div class="absolute top-3 right-3 w-7 h-7 border-t-2 border-r-2 border-gold/60 rounded-tr-lg pointer-events-none"></div>
+        <div class="absolute bottom-3 left-3 w-7 h-7 border-b-2 border-l-2 border-gold/60 rounded-bl-lg pointer-events-none"></div>
+        <div class="absolute bottom-3 right-3 w-7 h-7 border-b-2 border-r-2 border-gold/60 rounded-br-lg pointer-events-none"></div>
+
+        <!-- Subtle internal ambient crimson orb -->
+        <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-crimson/15 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-16 -left-16 w-48 h-48 rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
+
+        <!-- Minimal Animated Birthday Cake Accent (SVG) -->
+        <div class="flex justify-center mb-5 reveal-item delay-2">
+          <svg class="w-16 h-16 sm:w-20 sm:h-20" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Soft halo -->
+            <circle cx="48" cy="30" r="18" fill="rgba(246,223,140,0.16)" />
+            <!-- Candles -->
+            <rect x="33" y="26" width="5" height="16" rx="2" fill="#e11d48" />
+            <rect x="45.5" y="22" width="5" height="20" rx="2" fill="url(#metalGold)" />
+            <rect x="58" y="26" width="5" height="16" rx="2" fill="#f8fafc" />
+            <!-- Flickering Flames -->
+            <path class="candle-flame" d="M35.5 14 C38.5 19 38.5 23 35.5 25 C32.5 23 32.5 19 35.5 14 Z" fill="#fde047" />
+            <path class="candle-flame" style="animation-delay:0.2s" d="M48 9 C51.5 15 51.5 19 48 21 C44.5 19 44.5 15 48 9 Z" fill="#facc15" />
+            <path class="candle-flame" style="animation-delay:0.35s" d="M60.5 14 C63.5 19 63.5 23 60.5 25 C57.5 23 57.5 19 60.5 14 Z" fill="#fde047" />
+            <!-- Upper frosting tier -->
+            <rect x="23" y="42" width="50" height="16" rx="6" fill="#18181b" stroke="#d4af37" stroke-width="1.5" />
+            <path d="M25 46 C31 53 36 45 42 52 C48 44 54 53 60 46 C65 52 70 46 72 48" stroke="#f8fafc" stroke-width="3" stroke-linecap="round" fill="none" />
+            <!-- Lower tier -->
+            <rect x="14" y="57" width="68" height="22" rx="7" fill="#9f1239" stroke="#f6df8c" stroke-width="1.5" />
+            <path d="M22 68 H74" stroke="url(#metalGold)" stroke-width="2" stroke-dasharray="6 5" />
+            <!-- Plate -->
+            <rect x="8" y="79" width="80" height="6" rx="3" fill="url(#metalGold)" />
+          </svg>
+        </div>
+
+        <!-- Exact Requested Greeting Content with smooth staggered entrance -->
+        <div class="relative z-10 text-center space-y-4 sm:space-y-5 text-base sm:text-lg leading-relaxed text-zinc-100">
+          <p class="font-display font-bold text-xl sm:text-2xl text-white reveal-item delay-3">
+            Selamat ulang tahun, Aldi! 🎉
+          </p>
+
+          <p class="text-zinc-200 font-normal reveal-item delay-4">
+            Semoga panjang umur, sehat selalu, dilancarkan segala urusannya, semakin sukses, dan semua impianmu bisa tercapai.
+          </p>
+
+          <p class="text-zinc-200 font-normal reveal-item delay-5">
+            Tetap jadi orang yang asik, jangan lupa bahagia, dan semoga rezekinya semakin lancar!
+          </p>
+
+          <p class="text-goldLight font-semibold bg-white/[0.04] inline-block px-5 py-2.5 rounded-2xl border border-gold/25 reveal-item delay-6">
+            Maaf ya, kadonya cuma ucapan. WKWKWK 🤣
+          </p>
+
+          <p class="text-zinc-100 font-medium reveal-item delay-6">
+            Tapi doa terbaik selalu menyertaimu!
+          </p>
+
+          <!-- Stylish divider -->
+          <div class="pt-3 flex items-center justify-center gap-3 reveal-item delay-7">
+            <span class="h-[1px] w-14 sm:w-24 bg-gradient-to-r from-transparent to-gold/70"></span>
+            <span class="text-crimson text-sm">◆</span>
+            <span class="h-[1px] w-14 sm:w-24 bg-gradient-to-l from-transparent to-gold/70"></span>
+          </div>
+
+          <!-- Exact Closing Signature -->
+          <p class="pt-1 font-display font-extrabold text-sm sm:text-base tracking-[0.2em] uppercase text-gold-gradient reveal-item delay-7">
+            FROM: TEMANMU 😎
+          </p>
+        </div>
+      </section>
+
+      <!-- 4. BOTTOM INTERACTIVE ACTION BUTTONS -->
+      <div class="mt-8 sm:mt-10 flex flex-wrap items-center justify-center gap-3 sm:gap-4 reveal-item delay-7">
+        <button
+          id="btn-replay-main"
+          type="button"
+          class="btn-cta-glow inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-full font-display font-bold text-xs sm:text-sm uppercase tracking-[0.14em] text-white cursor-pointer"
+        >
+          <svg class="w-4 h-4 text-goldLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+            <path d="M3 3v5h5"></path>
+          </svg>
+          <span>Ulang Animasi</span>
+        </button>
+
+        <button
+          id="btn-confetti"
+          type="button"
+          class="btn-glass inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-display font-bold text-xs sm:text-sm uppercase tracking-[0.12em] text-white cursor-pointer"
+        >
+          <span>🎊</span>
+          <span>Confetti Lagi!</span>
+        </button>
+
+        <button
+          type="button"
+          data-music-toggle
+          class="btn-glass inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full font-display font-bold text-xs sm:text-sm uppercase tracking-[0.12em] text-goldLight cursor-pointer"
+        >
+          <span class="eq-wrap flex items-end gap-[2.5px] h-3.5" aria-hidden="true">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+          </span>
+          <span class="music-label">Musik: OFF</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="w-full py-5 px-4 text-center border-t border-white/5 text-[11px] sm:text-xs text-zinc-500">
+      Dibuat khusus untuk merayakan ulang tahun <span class="text-goldLight font-medium">Dek Aldi</span> • Honda PCX 160 Night Edition
+    </footer>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT LOGIC:
+       1. Ambient bokeh night particles & twinkling stars
+       2. Confetti cannon physics engine (HiDPI responsive)
+       3. Floating metallic birthday balloons generator
+       4. Cheerful Birthday Music Synthesizer (Tone.js + Web Audio API fallback)
+       5. Honda PCX 160 interactive color switcher, LED toggle & Answer Back chime
+       6. Reveal, replay, and non-blocking toast controller
+       ===================================================================== -->
+  <script>
+    (() => {
+      'use strict';
+
+      /* -------------------------------------------------------------------
+         DOM REFERENCES
+         ------------------------------------------------------------------- */
+      const introScreen = document.getElementById('intro-screen');
+      const mainStage = document.getElementById('main-stage');
+      const btnOpenGreeting = document.getElementById('btn-open-greeting');
+      const btnReplayTop = document.getElementById('btn-replay-top');
+      const btnReplayMain = document.getElementById('btn-replay-main');
+      const btnConfetti = document.getElementById('btn-confetti');
+      const btnLightsToggle = document.getElementById('btn-lights-toggle');
+      const lightsDot = document.getElementById('lights-dot');
+      const lightsLabel = document.getElementById('lights-label');
+      const btnAnswerBack = document.getElementById('btn-answer-back');
+      const pcxSvgWrapper = document.getElementById('pcx-svg-wrapper');
+      const pcxSvg = document.getElementById('honda-pcx-svg');
+      const stageRimRight = document.getElementById('stage-rim-right');
+      const stageRimLeft = document.getElementById('stage-rim-left');
+      const balloonsLayer = document.getElementById('balloons-layer');
+      const sparklesContainer = document.getElementById('sparkles-container');
+      const toastPill = document.getElementById('toast-pill');
+
+      const musicToggleButtons = document.querySelectorAll('[data-music-toggle]');
+      const colorSwatches = document.querySelectorAll('[data-pcx-color]');
+
+      let hasOpened = false;
+      let lightsOn = true;
+      let isMusicPlaying = false;
+      let toastTimer = null;
+      let balloonInterval = null;
+
+      /* -------------------------------------------------------------------
+         TOAST NOTIFICATION HELPER (No alert() ever!)
+         ------------------------------------------------------------------- */
+      function showToast(message) {
+        if (!toastPill) return;
+        toastPill.textContent = message;
+        toastPill.classList.remove('opacity-0', 'translate-y-4');
+        toastPill.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastPill.classList.remove('opacity-100', 'translate-y-0');
+          toastPill.classList.add('opacity-0', 'translate-y-4');
+        }, 2600);
+      }
+
+      /* -------------------------------------------------------------------
+         1. AMBIENT NIGHT BOKEH CANVAS & TWINKLING STARS
+         ------------------------------------------------------------------- */
+      const bokehCanvas = document.getElementById('bokeh-canvas');
+      const bCtx = bokehCanvas.getContext('2d');
+      let bokehParticles = [];
+
+      function resizeBokeh() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        bokehCanvas.width = window.innerWidth * dpr;
+        bokehCanvas.height = window.innerHeight * dpr;
+        bCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function initBokeh() {
+        bokehParticles = [];
+        const count = window.innerWidth < 640 ? 22 : 38;
+        const palette = [
+          'rgba(225, 29, 72, 0.14)',
+          'rgba(212, 175, 55, 0.14)',
+          'rgba(246, 223, 140, 0.10)',
+          'rgba(255, 255, 255, 0.08)',
+        ];
+        for (let i = 0; i < count; i++) {
+          bokehParticles.push({
+            x: Math.random() * window.innerWidth,
+            y: Math.random() * window.innerHeight,
+            r: Math.random() * 24 + 6,
+            vx: (Math.random() - 0.5) * 0.25,
+            vy: -Math.random() * 0.35 - 0.08,
+            color: palette[Math.floor(Math.random() * palette.length)],
+          });
+        }
+      }
+
+      function animateBokeh() {
+        bCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        for (const p of bokehParticles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.y + p.r < 0) {
+            p.y = window.innerHeight + p.r;
+            p.x = Math.random() * window.innerWidth;
+          }
+          if (p.x < -p.r) p.x = window.innerWidth + p.r;
+          if (p.x > window.innerWidth + p.r) p.x = -p.r;
+
+          bCtx.beginPath();
+          bCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          bCtx.fillStyle = p.color;
+          bCtx.fill();
+        }
+        requestAnimationFrame(animateBokeh);
+      }
+
+      function createSparkles() {
+        sparklesContainer.innerHTML = '';
+        const count = window.innerWidth < 640 ? 18 : 30;
+        for (let i = 0; i < count; i++) {
+          const star = document.createElement('div');
+          star.className = 'sparkle-star';
+          const size = Math.random() * 10 + 6;
+          const color = i % 3 === 0 ? '#f6df8c' : i % 3 === 1 ? '#e11d48' : '#ffffff';
+          star.style.left = `${Math.random() * 100}%`;
+          star.style.top = `${Math.random() * 88}%`;
+          star.style.width = `${size}px`;
+          star.style.height = `${size}px`;
+          star.style.animationDuration = `${2.2 + Math.random() * 3.4}s`;
+          star.style.animationDelay = `${Math.random() * 3}s`;
+          star.innerHTML = `<svg viewBox="0 0 24 24" fill="${color}" xmlns="http://www.w3.org/2000/svg"><path d="M12 0 L14.8 9.2 L24 12 L14.8 14.8 L12 24 L9.2 14.8 L0 12 L9.2 9.2 Z"/></svg>`;
+          sparklesContainer.appendChild(star);
+        }
+      }
+
+      /* -------------------------------------------------------------------
+         2. CONFETTI CANNON PHYSICS ENGINE (HiDPI 60FPS)
+         ------------------------------------------------------------------- */
+      const confettiCanvas = document.getElementById('confetti-canvas');
+      const cCtx = confettiCanvas.getContext('2d');
+      let confettiPieces = [];
+      let confettiRaf = null;
+
+      const CONFETTI_COLORS = [
+        '#e11d48', // Crimson red
+        '#f43f5e', // Bright rose red
+        '#d4af37', // Classic gold
+        '#f6df8c', // Champagne gold
+        '#ffffff', // Crisp white
+        '#27272a', // Obsidian black foil
+      ];
+
+      function resizeConfetti() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        confettiCanvas.width = window.innerWidth * dpr;
+        confettiCanvas.height = window.innerHeight * dpr;
+        cCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function spawnConfettiBurst(originX, originY, count, spreadRad, powerMin, powerMax, angleBase) {
+        for (let i = 0; i < count; i++) {
+          const angle = angleBase + (Math.random() - 0.5) * spreadRad;
+          const speed = powerMin + Math.random() * (powerMax - powerMin);
+          const shapeRoll = Math.random();
+          confettiPieces.push({
+            x: originX,
+            y: originY,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            w: 6 + Math.random() * 8,
+            h: 4 + Math.random() * 10,
+            color: CONFETTI_COLORS[Math.floor(Math.random() * CONFETTI_COLORS.length)],
+            rotation: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 0.28,
+            tilt: Math.random() * Math.PI,
+            tiltSpeed: 0.06 + Math.random() * 0.1,
+            gravity: 0.20 + Math.random() * 0.10,
+            drag: 0.986,
+            shape: shapeRoll < 0.65 ? 'rect' : shapeRoll < 0.88 ? 'circle' : 'ribbon',
+            life: 1,
+            decay: 0.004 + Math.random() * 0.004,
+          });
+        }
+
+        if (!confettiRaf) {
+          confettiRaf = requestAnimationFrame(updateConfetti);
+        }
+      }
+
+      function launchCelebrationConfetti() {
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        // Left & right angled cannons
+        spawnConfettiBurst(w * 0.08, h * 0.72, 65, 1.05, 11, 20, -Math.PI * 0.32);
+        spawnConfettiBurst(w * 0.92, h * 0.72, 65, 1.05, 11, 20, -Math.PI * 0.68);
+        // Center upper celebratory fountain
+        setTimeout(() => {
+          spawnConfettiBurst(w * 0.5, h * 0.12, 70, Math.PI * 0.85, 3, 9, Math.PI * 0.5);
+        }, 320);
+      }
+
+      function updateConfetti() {
+        cCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+        for (let i = confettiPieces.length - 1; i >= 0; i--) {
+          const p = confettiPieces[i];
+          p.vy += p.gravity;
+          p.vx *= p.drag;
+          p.vy *= p.drag;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rotation += p.rotSpeed;
+          p.tilt += p.tiltSpeed;
+
+          // Fade gracefully only near bottom / end of lifespan
+          if (p.y > window.innerHeight * 0.75) {
+            p.life -= p.decay * 2.2;
+          } else {
+            p.life -= p.decay * 0.4;
+          }
+
+          if (p.life <= 0 || p.y > window.innerHeight + 60) {
+            confettiPieces.splice(i, 1);
+            continue;
+          }
+
+          cCtx.save();
+          cCtx.translate(p.x, p.y);
+          cCtx.rotate(p.rotation);
+          cCtx.globalAlpha = Math.max(0, Math.min(1, p.life));
+          cCtx.fillStyle = p.color;
+
+          const scaleY = Math.cos(p.tilt);
+          if (p.shape === 'rect') {
+            cCtx.fillRect(-p.w / 2, (-p.h / 2) * scaleY, p.w, p.h * scaleY);
+          } else if (p.shape === 'circle') {
+            cCtx.beginPath();
+            cCtx.ellipse(0, 0, p.w * 0.42, p.w * 0.42 * Math.max(0.25, Math.abs(scaleY)), 0, 0, Math.PI * 2);
+            cCtx.fill();
+          } else {
+            cCtx.fillRect(-p.w * 0.8, -1.8, p.w * 1.6, 3.6);
+          }
+          cCtx.restore();
+        }
+
+        if (confettiPieces.length > 0) {
+          confettiRaf = requestAnimationFrame(updateConfetti);
+        } else {
+          confettiRaf = null;
+        }
+      }
+
+      /* -------------------------------------------------------------------
+         3. FLOATING LUXURY BIRTHDAY BALLOONS GENERATOR
+         ------------------------------------------------------------------- */
+      const BALLOON_THEMES = [
+        { main: '#e11d48', rim: '#fda4af', shadow: '#881337' }, // Crimson Red
+        { main: '#d4af37', rim: '#fef08a', shadow: '#713f12' }, // Metallic Gold
+        { main: '#18181b', rim: '#a1a1aa', shadow: '#09090b' }, // Glossy Black
+        { main: '#f8fafc', rim: '#ffffff', shadow: '#cbd5e1' }, // Pearl White
+      ];
+
+      function spawnBalloon() {
+        const el = document.createElement('div');
+        el.className = 'floating-balloon';
+
+        // Keep balloons framed along left/right edges so text & PCX stay crisp
+        const isLeft = Math.random() < 0.5;
+        const leftPercent = isLeft ? Math.random() * 16 + 1 : Math.random() * 16 + 83;
+        const size = 40 + Math.random() * 24;
+        const duration = 9 + Math.random() * 5.5;
+        const theme = BALLOON_THEMES[Math.floor(Math.random() * BALLOON_THEMES.length)];
+        const uid = `bal_${Math.random().toString(36).slice(2, 8)}`;
+
+        el.style.left = `${leftPercent}%`;
+        el.style.width = `${size}px`;
+        el.style.animationDuration = `${duration}s`;
+
+        el.innerHTML = `
+          <svg viewBox="0 0 60 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="${uid}" cx="35%" cy="30%" r="68%">
+                <stop offset="0%" stop-color="${theme.rim}" stop-opacity="0.95"/>
+                <stop offset="45%" stop-color="${theme.main}"/>
+                <stop offset="100%" stop-color="${theme.shadow}"/>
+              </radialGradient>
+            </defs>
+            <!-- Curved balloon string -->
+            <path d="M30 63 Q24 80 32 95 T29 110" stroke="rgba(246,223,140,0.45)" stroke-width="1.2" fill="none"/>
+            <!-- Knot -->
+            <polygon points="26,62 34,62 30,57" fill="${theme.shadow}"/>
+            <!-- Balloon body -->
+            <ellipse cx="30" cy="31" rx="24" ry="28" fill="url(#${uid})"/>
+            <!-- Glossy studio highlight -->
+            <ellipse cx="21" cy="20" rx="5.5" ry="10" transform="rotate(-24 21 20)" fill="#ffffff" opacity="0.32"/>
+          </svg>
+        `;
+
+        balloonsLayer.appendChild(el);
+        setTimeout(() => {
+          el.remove();
+        }, duration * 1000 + 400);
+      }
+
+      function launchBalloonWave() {
+        for (let i = 0; i < 6; i++) {
+          setTimeout(spawnBalloon, i * 420);
+        }
+        clearInterval(balloonInterval);
+        balloonInterval = setInterval(spawnBalloon, 2400);
+      }
+
+      /* -------------------------------------------------------------------
+         4. CHEERFUL BIRTHDAY MUSIC SYNTHESIZER
+         Uses Tone.js CDN with a bulletproof native Web Audio API fallback.
+         Strictly NO autoplay before user interaction!
+         ------------------------------------------------------------------- */
+      // Happy Birthday melody + warm chords in cheerful F major (~128 BPM)
+      const MELODY_SEQ = [
+        // Line 1: Happy Birthday to you
+        { note: 'C4', beats: 0.75 }, { note: 'C4', beats: 0.25 }, { note: 'D4', beats: 1 },
+        { note: 'C4', beats: 1 }, { note: 'F4', beats: 1 }, { note: 'E4', beats: 2 },
+        // Line 2: Happy Birthday to you
+        { note: 'C4', beats: 0.75 }, { note: 'C4', beats: 0.25 }, { note: 'D4', beats: 1 },
+        { note: 'C4', beats: 1 }, { note: 'G4', beats: 1 }, { note: 'F4', beats: 2 },
+        // Line 3: Happy Birthday dear Aldi
+        { note: 'C4', beats: 0.75 }, { note: 'C4', beats: 0.25 }, { note: 'C5', beats: 1 },
+        { note: 'A4', beats: 1 }, { note: 'F4', beats: 1 }, { note: 'E4', beats: 1 }, { note: 'D4', beats: 2 },
+        // Line 4: Happy Birthday to you
+        { note: 'Bb4', beats: 0.75 }, { note: 'Bb4', beats: 0.25 }, { note: 'A4', beats: 1 },
+        { note: 'F4', beats: 1 }, { note: 'G4', beats: 1 }, { note: 'F4', beats: 2.2 },
+        // Cheerful sparkle turnaround rest
+        { note: null, beats: 0.8 },
+      ];
+
+      // Chord progression aligned to beat offsets
+      const CHORD_SEQ = [
+        { chord: ['F3', 'A3', 'C4'], beat: 1, dur: 3 },
+        { chord: ['C3', 'G3', 'Bb3'], beat: 4, dur: 3 },
+        { chord: ['C3', 'G3', 'Bb3'], beat: 7, dur: 3 },
+        { chord: ['F3', 'A3', 'C4'], beat: 10, dur: 3 },
+        { chord: ['F3', 'A3', 'Eb4'], beat: 13, dur: 3 },
+        { chord: ['Bb2', 'F3', 'D4'], beat: 16, dur: 3 },
+        { chord: ['C3', 'F3', 'A3'], beat: 19, dur: 1.5 },
+        { chord: ['C3', 'G3', 'Bb3'], beat: 20.5, dur: 1.5 },
+        { chord: ['F3', 'A3', 'C4', 'G4'], beat: 22, dur: 2.8 },
+      ];
+
+      const NOTE_FREQS = {
+        Bb2: 116.54, C3: 130.81, F3: 174.61, G3: 196.00, A3: 220.00, Bb3: 233.08,
+        C4: 261.63, D4: 293.66, Eb4: 311.13, E4: 329.63, F4: 349.23, G4: 392.00,
+        A4: 440.00, Bb4: 466.16, C5: 523.25,
+      };
+
+      const BEAT_SEC = 60 / 128; // Upbeat joyful tempo
+      const LOOP_TOTAL_SEC = 25 * BEAT_SEC;
+
+      let toneLead = null;
+      let tonePad = null;
+      let toneLoopTimer = null;
+      let webAudioCtx = null;
+      let webAudioLoopTimer = null;
+      let activeUsingTone = false;
+
+      function updateMusicUI() {
+        musicToggleButtons.forEach((btn) => {
+          btn.classList.toggle('music-playing', isMusicPlaying);
+          btn.classList.toggle('border-gold/70', isMusicPlaying);
+          const lbl = btn.querySelector('.music-label');
+          const lblShort = btn.querySelector('.music-label-short');
+          if (lbl) lbl.textContent = isMusicPlaying ? 'Musik: ON' : 'Musik: OFF';
+          if (lblShort) lblShort.textContent = isMusicPlaying ? 'ON' : 'OFF';
+        });
+      }
+
+      // Play one joyful cycle via Tone.js
+      function playToneCycle() {
+        if (!isMusicPlaying || !toneLead || !tonePad) return;
+        const now = Tone.now() + 0.05;
+        let offset = 0;
+
+        MELODY_SEQ.forEach((item) => {
+          if (item.note) {
+            toneLead.triggerAttackRelease(item.note, item.beats * BEAT_SEC * 0.85, now + offset, 0.72);
+          }
+          offset += item.beats * BEAT_SEC;
+        });
+
+        CHORD_SEQ.forEach((item) => {
+          tonePad.triggerAttackRelease(
+            item.chord,
+            item.dur * BEAT_SEC * 0.92,
+            now + item.beat * BEAT_SEC,
+            0.22
+          );
+        });
+      }
+
+      // Fallback Web Audio API synthesizer if Tone.js isn't available
+      function playWebAudioCycle() {
+        if (!isMusicPlaying || !webAudioCtx) return;
+        const now = webAudioCtx.currentTime + 0.05;
+        let offset = 0;
+
+        MELODY_SEQ.forEach((item) => {
+          if (item.note && NOTE_FREQS[item.note]) {
+            const osc = webAudioCtx.createOscillator();
+            const gain = webAudioCtx.createGain();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(NOTE_FREQS[item.note], now + offset);
+            gain.gain.setValueAtTime(0.001, now + offset);
+            gain.gain.exponentialRampToValueAtTime(0.18, now + offset + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + offset + item.beats * BEAT_SEC * 0.88);
+            osc.connect(gain);
+            gain.connect(webAudioCtx.destination);
+            osc.start(now + offset);
+            osc.stop(now + offset + item.beats * BEAT_SEC);
+          }
+          offset += item.beats * BEAT_SEC;
+        });
+
+        CHORD_SEQ.forEach((item) => {
+          item.chord.forEach((n) => {
+            if (!NOTE_FREQS[n]) return;
+            const osc = webAudioCtx.createOscillator();
+            const gain = webAudioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(NOTE_FREQS[n], now + item.beat * BEAT_SEC);
+            gain.gain.setValueAtTime(0.001, now + item.beat * BEAT_SEC);
+            gain.gain.exponentialRampToValueAtTime(0.035, now + item.beat * BEAT_SEC + 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + (item.beat + item.dur) * BEAT_SEC);
+            osc.connect(gain);
+            gain.connect(webAudioCtx.destination);
+            osc.start(now + item.beat * BEAT_SEC);
+            osc.stop(now + (item.beat + item.dur) * BEAT_SEC + 0.05);
+          });
+        });
+      }
+
+      async function startMusic() {
+        try {
+          if (typeof Tone !== 'undefined') {
+            await Tone.start();
+            if (!toneLead) {
+              const reverb = new Tone.Reverb({ decay: 1.8, wet: 0.28 }).toDestination();
+              toneLead = new Tone.PolySynth(Tone.Synth, {
+                oscillator: { type: 'triangle' },
+                envelope: { attack: 0.015, decay: 0.22, sustain: 0.25, release: 0.55 },
+              }).connect(reverb);
+              toneLead.volume.value = -8;
+
+              tonePad = new Tone.PolySynth(Tone.Synth, {
+                oscillator: { type: 'sine' },
+                envelope: { attack: 0.14, decay: 0.4, sustain: 0.45, release: 0.9 },
+              }).connect(reverb);
+              tonePad.volume.value = -16;
+            }
+            activeUsingTone = true;
+            isMusicPlaying = true;
+            playToneCycle();
+            clearInterval(toneLoopTimer);
+            toneLoopTimer = setInterval(playToneCycle, LOOP_TOTAL_SEC * 1000);
+          } else {
+            throw new Error('Tone unavailable, switching to Web Audio API');
+          }
+        } catch (err) {
+          // Bulletproof native Web Audio API fallback
+          try {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (!webAudioCtx) webAudioCtx = new AudioCtx();
+            if (webAudioCtx.state === 'suspended') await webAudioCtx.resume();
+            activeUsingTone = false;
+            isMusicPlaying = true;
+            playWebAudioCycle();
+            clearInterval(webAudioLoopTimer);
+            webAudioLoopTimer = setInterval(playWebAudioCycle, LOOP_TOTAL_SEC * 1000);
+          } catch (audioErr) {
+            isMusicPlaying = false;
+            showToast('Audio belum diizinkan oleh browser 😅');
+          }
+        }
+        updateMusicUI();
+      }
+
+      function stopMusic() {
+        isMusicPlaying = false;
+        clearInterval(toneLoopTimer);
+        clearInterval(webAudioLoopTimer);
+        toneLoopTimer = null;
+        webAudioLoopTimer = null;
+        try {
+          if (toneLead) toneLead.releaseAll();
+          if (tonePad) tonePad.releaseAll();
+        } catch (_) {}
+        updateMusicUI();
+      }
+
+      function toggleMusic() {
+        if (isMusicPlaying) {
+          stopMusic();
+          showToast('Musik dimatikan 🔇');
+        } else {
+          startMusic();
+          showToast('Musik ulang tahun diputar 🎵');
+        }
+      }
+
+      // Authentic Honda Smart Key "Answer Back" double-chirp sound effect
+      async function playAnswerBackChime() {
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          const ctx = (activeUsingTone && typeof Tone !== 'undefined')
+            ? Tone.getContext().rawContext
+            : (webAudioCtx || (webAudioCtx = new AudioCtx()));
+          if (ctx.state === 'suspended') await ctx.resume();
+
+          [0, 0.16].forEach((delay) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(1920, ctx.currentTime + delay);
+            osc.frequency.exponentialRampToValueAtTime(2280, ctx.currentTime + delay + 0.06);
+            gain.gain.setValueAtTime(0.001, ctx.currentTime + delay);
+            gain.gain.exponentialRampToValueAtTime(0.08, ctx.currentTime + delay + 0.015);
+            gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + delay + 0.09);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(ctx.currentTime + delay);
+            osc.stop(ctx.currentTime + delay + 0.11);
+          });
+        } catch (_) {}
+      }
+
+      /* -------------------------------------------------------------------
+         5. HONDA PCX 160 INTERACTIONS (COLOR SWITCHER, LED BEAM, ANSWER BACK)
+         ------------------------------------------------------------------- */
+      const PCX_COLOR_THEMES = {
+        black: {
+          body: ['#2b2d34', '#17191f', '#24262e', '#121318', '#0b0c10'],
+          upper: ['#4e525f', '#272a33', '#383c47', '#181920'],
+          boom: ['#3c404b', '#202229', '#131419'],
+          rimLeft: 'bg-white/10',
+          rimRight: 'bg-crimson/25',
+          label: 'Matte Black Edition 🖤',
+        },
+        red: {
+          body: ['#be123c', '#881337', '#9f1239', '#6e0d2a', '#3d0718'],
+          upper: ['#fb7185', '#be123c', '#e11d48', '#881337'],
+          boom: ['#9f1239', '#4c0519', '#1f050d'],
+          rimLeft: 'bg-crimson/25',
+          rimRight: 'bg-gold/25',
+          label: 'Majestic Red Edition ❤️',
+        },
+        white: {
+          body: ['#f8fafc', '#e2e8f0', '#f1f5f9', '#cbd5e1', '#94a3b8'],
+          upper: ['#ffffff', '#e2e8f0', '#f8fafc', '#cbd5e1'],
+          boom: ['#cbd5e1', '#64748b', '#334155'],
+          rimLeft: 'bg-sky-200/15',
+          rimRight: 'bg-gold/25',
+          label: 'Pearl White Edition 🤍',
+        },
+      };
+
+      function applyPcxColor(key) {
+        const theme = PCX_COLOR_THEMES[key];
+        if (!theme) return;
+
+        theme.body.forEach((hex, idx) => {
+          const stop = document.getElementById(`bodyStop${idx + 1}`);
+          if (stop) stop.setAttribute('stop-color', hex);
+        });
+        theme.upper.forEach((hex, idx) => {
+          const stop = document.getElementById(`upperStop${idx + 1}`);
+          if (stop) stop.setAttribute('stop-color', hex);
+        });
+        theme.boom.forEach((hex, idx) => {
+          const stop = document.getElementById(`boomStop${idx + 1}`);
+          if (stop) stop.setAttribute('stop-color', hex);
+        });
+
+        stageRimLeft.className = `absolute top-1/4 -left-16 w-72 h-72 rounded-full blur-[80px] transition-colors duration-700 ${theme.rimLeft}`;
+        stageRimRight.className = `absolute top-1/4 -right-12 w-80 h-72 rounded-full blur-[90px] transition-colors duration-700 ${theme.rimRight}`;
+
+        colorSwatches.forEach((btn) => {
+          btn.classList.toggle('active', btn.dataset.pcxColor === key);
+        });
+
+        showToast(`Warna PCX diubah ke ${theme.label}`);
+      }
+
+      function toggleHeadlights() {
+        lightsOn = !lightsOn;
+        pcxSvg.classList.toggle('lights-off', !lightsOn);
+        lightsLabel.textContent = lightsOn ? 'Lampu LED: ON' : 'Lampu LED: OFF';
+        lightsDot.className = lightsOn
+          ? 'w-2 h-2 rounded-full bg-sky-300 shadow-[0_0_8px_#7dd3fc]'
+          : 'w-2 h-2 rounded-full bg-zinc-600';
+      }
+
+      function triggerAnswerBack() {
+        pcxSvg.classList.remove('answer-back-active');
+        void pcxSvg.offsetWidth; // Force reflow so animation replays cleanly
+        pcxSvg.classList.add('answer-back-active');
+        playAnswerBackChime();
+
+        // Small celebratory confetti spark above the PCX
+        const rect = pcxSvgWrapper.getBoundingClientRect();
+        spawnConfettiBurst(
+          rect.left + rect.width * 0.5,
+          rect.top + rect.height * 0.42,
+          28,
+          Math.PI * 0.9,
+          5,
+          12,
+          -Math.PI * 0.5
+        );
+        showToast('Beep-beep! Answer Back PCX aktif ✨');
+      }
+
+      /* -------------------------------------------------------------------
+         6. MAIN REVEAL & REPLAY CONTROLLERS
+         ------------------------------------------------------------------- */
+      function openGreeting() {
+        hasOpened = true;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        introScreen.classList.add('hidden-stage');
+
+        setTimeout(() => {
+          mainStage.classList.add('revealed');
+          launchCelebrationConfetti();
+          launchBalloonWave();
+        }, 280);
+      }
+
+      function replayCelebration() {
+        if (!hasOpened) {
+          openGreeting();
+          return;
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        mainStage.classList.remove('revealed');
+        balloonsLayer.innerHTML = '';
+
+        setTimeout(() => {
+          mainStage.classList.add('revealed');
+          launchCelebrationConfetti();
+          launchBalloonWave();
+          showToast('Animasi perayaan diulang! 🎉');
+        }, 180);
+      }
+
+      /* -------------------------------------------------------------------
+         EVENT LISTENERS & INITIALIZATION
+         ------------------------------------------------------------------- */
+      btnOpenGreeting.addEventListener('click', openGreeting);
+      btnReplayTop.addEventListener('click', replayCelebration);
+      btnReplayMain.addEventListener('click', replayCelebration);
+      btnConfetti.addEventListener('click', () => {
+        launchCelebrationConfetti();
+        showToast('Woohoo! Confetti meluncur! 🎊');
+      });
+
+      musicToggleButtons.forEach((btn) => btn.addEventListener('click', toggleMusic));
+      colorSwatches.forEach((btn) => btn.addEventListener('click', () => applyPcxColor(btn.dataset.pcxColor)));
+      btnLightsToggle.addEventListener('click', toggleHeadlights);
+      btnAnswerBack.addEventListener('click', (e) => {
+        e.stopPropagation();
+        triggerAnswerBack();
+      });
+      pcxSvgWrapper.addEventListener('click', triggerAnswerBack);
+
+      window.addEventListener('resize', () => {
+        resizeBokeh();
+        resizeConfetti();
+        createSparkles();
+      });
+
+      // Start ambient background smoothly on window load
+      window.onload = function () {
+        try {
+          resizeBokeh();
+          resizeConfetti();
+          initBokeh();
+          createSparkles();
+          animateBokeh();
+        } catch (err) {
+          console.error('Initialization error:', err);
+        }
+      };
+    })();
+  </script>
+</body>
+</html>
